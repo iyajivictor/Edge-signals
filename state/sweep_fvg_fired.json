@@ -796,5 +796,25 @@
     "pair": "USDJPY",
     "side": "SSL",
     "top": 159.08397
+  },
+  "ZONE_USDJPY_BSL_159.56954": {
+    "fired_at": "2026-12-28T01:00:34.868490+00:00",
+    "type": "zone",
+    "pair": "USDJPY",
+    "side": "BSL",
+    "top": 159.56954
+  },
+  "SWEEP_USDJPY_202612010015": {
+    "fired_at": "2026-12-28T01:00:34.868539+00:00",
+    "type": "sweep",
+    "pair": "USDJPY",
+    "time": "2026-12-01T00:15:00+00:00"
+  },
+  "SIG_USDJPY_short_159.598": {
+    "fired_at": "2026-12-28T01:00:34.868583+00:00",
+    "type": "signal",
+    "pair": "USDJPY",
+    "direction": "short",
+    "entry": 159.59806
   }
 }
